@@ -5050,7 +5050,7 @@
           "lib/netstandard1.3/System.Xml.XDocument.dll": {}
         }
       },
-      "ToolsShopReusables/1.0.15": {
+      "ToolsShopReusables/1.0.20": {
         "type": "package",
         "dependencies": {
           "UiPath.Excel.Activities": "3.4.1",
@@ -12001,7 +12001,7 @@
           "lib/netstandard1.3/System.Xml.XDocument.dll": {}
         }
       },
-      "ToolsShopReusables/1.0.15": {
+      "ToolsShopReusables/1.0.20": {
         "type": "package",
         "dependencies": {
           "UiPath.Excel.Activities": "3.4.1",
@@ -23996,10 +23996,10 @@
         "system.xml.xdocument.nuspec"
       ]
     },
-    "ToolsShopReusables/1.0.15": {
-      "sha512": "RyDzWtKcgbyf3h4lceCe/3IfGd/NPlqbgWGnaEKr7rTq7u/cphm60+TlCVrgeUMp10Fm2JoxbBQAYYetbvbXbA==",
+    "ToolsShopReusables/1.0.20": {
+      "sha512": "L45nI5JgFKrlz3SwPhqyk/qlyQtkVGh1wsi/8GFnuV18i2OW9tJW86y9LLmIyzEZejOyKaqRF3hF55odb3bvkg==",
       "type": "package",
-      "path": "toolsshopreusables/1.0.15",
+      "path": "toolsshopreusables/1.0.20",
       "files": [
         ".nupkg.metadata",
         "content/.package/image.png",
@@ -24380,7 +24380,7 @@
         "lib/net8.0-windows7.0/ToolsShopReusables.Core.xml",
         "lib/net8.0-windows7.0/ToolsShopReusables.dll",
         "lib/net8.0-windows7.0/ToolsShopReusables_Expressions.dll",
-        "toolsshopreusables.1.0.15.nupkg.sha512",
+        "toolsshopreusables.1.0.20.nupkg.sha512",
         "toolsshopreusables.nuspec"
       ]
     },
@@ -27276,7 +27276,7 @@
     "": [],
     "net8.0-windows7.0": [
       "CustomTestReporter >= 1.0.5 <= 1.0.5",
-      "ToolsShopReusables >= 1.0.15 <= 1.0.15",
+      "ToolsShopReusables >= 1.0.20 <= 1.0.20",
       "UiPath.GSuite.Activities >= 3.7.10 <= 3.7.10",
       "UiPath.System.Activities >= 25.12.0-preview <= 25.12.0-preview",
       "UiPath.Testing.Activities >= 25.10.0 <= 25.10.0"
@@ -27308,7 +27308,7 @@
           "ToolsShopReusables": {
             "include": "Runtime",
             "target": "Package",
-            "version": "[1.0.15, 1.0.15]"
+            "version": "[1.0.20, 1.0.20]"
           },
           "UiPath.GSuite.Activities": {
             "include": "Runtime",

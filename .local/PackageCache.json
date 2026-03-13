@@ -395,7 +395,7 @@
     {
       "Package": {
         "Id": "ToolsShopReusables",
-        "Version": "1.0.15"
+        "Version": "1.0.20"
       },
       "Assemblies": [
         "C:\\Users\\Testing\\.nuget\\packages\\atlassian.sdk\\12.1.1\\lib/netstandard2.0/Atlassian.Jira.dll",
@@ -536,9 +536,9 @@
         "C:\\Users\\Testing\\.nuget\\packages\\system.serviceprocess.servicecontroller\\6.0.1\\runtimes/win/lib/net6.0/System.ServiceProcess.ServiceController.dll",
         "C:\\Users\\Testing\\.nuget\\packages\\system.speech\\6.0.0\\runtimes/win/lib/net6.0/System.Speech.dll",
         "C:\\Users\\Testing\\.nuget\\packages\\system.web.services.description\\4.9.0\\lib/netstandard2.0/System.Web.Services.Description.dll",
-        "C:\\Users\\Testing\\.nuget\\packages\\toolsshopreusables\\1.0.15\\lib/net8.0-windows7.0/ToolsShopReusables.Core.dll",
-        "C:\\Users\\Testing\\.nuget\\packages\\toolsshopreusables\\1.0.15\\lib/net8.0-windows7.0/ToolsShopReusables.dll",
-        "C:\\Users\\Testing\\.nuget\\packages\\toolsshopreusables\\1.0.15\\lib/net8.0-windows7.0/ToolsShopReusables_Expressions.dll",
+        "C:\\Users\\Testing\\.nuget\\packages\\toolsshopreusables\\1.0.20\\lib/net8.0-windows7.0/ToolsShopReusables.Core.dll",
+        "C:\\Users\\Testing\\.nuget\\packages\\toolsshopreusables\\1.0.20\\lib/net8.0-windows7.0/ToolsShopReusables.dll",
+        "C:\\Users\\Testing\\.nuget\\packages\\toolsshopreusables\\1.0.20\\lib/net8.0-windows7.0/ToolsShopReusables_Expressions.dll",
         "C:\\Users\\Testing\\.nuget\\packages\\uipath\\26.1.169.31017-preview\\lib/net6.0-windows7.0/SapAutomationConnectivitySdk.dll",
         "C:\\Users\\Testing\\.nuget\\packages\\uipath\\26.1.169.31017-preview\\lib/net6.0-windows7.0/SapAutomationLogger.dll",
         "C:\\Users\\Testing\\.nuget\\packages\\uipath\\26.1.169.31017-preview\\lib/net6.0-windows7.0/SapWinGuiSdk.dll",
@@ -632,7 +632,7 @@
         "C:\\Users\\Testing\\.nuget\\packages\\uipath.webapi.activities.runtime\\2.3.2\\lib/net6.0-windows7.0/UiPath.Web.Activities.dll",
         "C:\\Users\\Testing\\.nuget\\packages\\uipath.webapi.activities.runtime\\2.3.2\\lib/net6.0-windows7.0/UiPath.Web.dll"
       ],
-      "Path": "C:\\Users\\Testing\\.nuget\\packages\\toolsshopreusables\\1.0.15"
+      "Path": "C:\\Users\\Testing\\.nuget\\packages\\toolsshopreusables\\1.0.20"
     }
   ],
   "Conflicts": [],
@@ -5212,7 +5212,7 @@
     },
     "ToolsShopReusables": {
       "Id": "ToolsShopReusables",
-      "Version": "1.0.15",
+      "Version": "1.0.20",
       "Dependencies": [
         {
           "Item1": "atuipath_utilities",
@@ -9184,14 +9184,14 @@
     {
       "Package": {
         "Id": "ToolsShopReusables",
-        "Version": "1.0.15"
+        "Version": "1.0.20"
       },
       "Assemblies": [
-        "C:\\Users\\Testing\\.nuget\\packages\\toolsshopreusables\\1.0.15\\lib\\net8.0-windows7.0\\ToolsShopReusables.Core.dll",
-        "C:\\Users\\Testing\\.nuget\\packages\\toolsshopreusables\\1.0.15\\lib\\net8.0-windows7.0\\ToolsShopReusables.dll",
-        "C:\\Users\\Testing\\.nuget\\packages\\toolsshopreusables\\1.0.15\\lib\\net8.0-windows7.0\\ToolsShopReusables_Expressions.dll"
+        "C:\\Users\\Testing\\.nuget\\packages\\toolsshopreusables\\1.0.20\\lib\\net8.0-windows7.0\\ToolsShopReusables.Core.dll",
+        "C:\\Users\\Testing\\.nuget\\packages\\toolsshopreusables\\1.0.20\\lib\\net8.0-windows7.0\\ToolsShopReusables.dll",
+        "C:\\Users\\Testing\\.nuget\\packages\\toolsshopreusables\\1.0.20\\lib\\net8.0-windows7.0\\ToolsShopReusables_Expressions.dll"
       ],
-      "Path": "C:\\Users\\Testing\\.nuget\\packages\\toolsshopreusables\\1.0.15"
+      "Path": "C:\\Users\\Testing\\.nuget\\packages\\toolsshopreusables\\1.0.20"
     },
     {
       "Package": {
